@@ -1,13 +1,21 @@
 ---
 import { Image } from "astro:assets";
+import anthropicIcon from "@/assets/tech/expertise/anthropic.svg";
+import claudeCodeIcon from "@/assets/tech/expertise/claude-code.svg";
+import codexIcon from "@/assets/tech/expertise/codex.svg";
 import crewaiIcon from "@/assets/tech/expertise/crewai.svg";
+import cursorIcon from "@/assets/tech/expertise/cursor.svg";
+import githubCopilotIcon from "@/assets/tech/expertise/github-copilot.svg";
 import lancedbIcon from "@/assets/tech/expertise/lancedb.svg";
 import langchainIcon from "@/assets/tech/expertise/langchain.svg";
+import langgraphIcon from "@/assets/tech/expertise/langgraph.svg";
 import mcpIcon from "@/assets/tech/expertise/mcp.svg";
+import openaiIcon from "@/assets/tech/expertise/openai.svg";
 import openrouterIcon from "@/assets/tech/expertise/openrouter.svg";
 import pineconeIcon from "@/assets/tech/expertise/pinecone.svg";
 import pythonIcon from "@/assets/tech/expertise/python.svg";
 import ragIcon from "@/assets/tech/expertise/rag.svg";
+import temporalIcon from "@/assets/tech/expertise/temporal.svg";
 import typescriptIcon from "@/assets/tech/expertise/typescript.svg";
 import H2 from "@/components/ui/typography/H2.astro";
 import Muted from "@/components/ui/typography/Muted.astro";
@@ -17,21 +25,39 @@ const description =
 
 const categories = [
   {
-    label: "LLM Routing",
-    icons: [{ icon: openrouterIcon, name: "OpenRouter" }],
+    label: "LLM Providers & Routing",
+    icons: [
+      { icon: openaiIcon, name: "OpenAI" },
+      { icon: anthropicIcon, name: "Anthropic" },
+      { icon: openrouterIcon, name: "OpenRouter" },
+    ],
   },
   {
     label: "Frameworks",
     icons: [
       { icon: langchainIcon, name: "LangChain" },
+      { icon: langgraphIcon, name: "LangGraph" },
       { icon: crewaiIcon, name: "CrewAI" },
     ],
+  },
+  {
+    label: "Durable Orchestration",
+    icons: [{ icon: temporalIcon, name: "Temporal" }],
   },
   {
     label: "Vector Databases",
     icons: [
       { icon: lancedbIcon, name: "LanceDB" },
       { icon: pineconeIcon, name: "Pinecone" },
+    ],
+  },
+  {
+    label: "AI Dev Tools",
+    icons: [
+      { icon: claudeCodeIcon, name: "Claude Code" },
+      { icon: codexIcon, name: "Codex" },
+      { icon: cursorIcon, name: "Cursor" },
+      { icon: githubCopilotIcon, name: "GitHub Copilot" },
     ],
   },
   {

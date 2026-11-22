@@ -2,11 +2,13 @@
 import { Image } from "astro:assets";
 import airLiquideLogo from "@/assets/companies/air-liquide.svg";
 import deltaRmLogo from "@/assets/companies/delta-rm.png";
+import engieLogo from "@/assets/companies/engie.svg";
 import mataLogo from "@/assets/companies/mata.svg";
 import metaLogo from "@/assets/companies/meta.svg";
 import ooneexLogo from "@/assets/companies/ooneex.svg";
 import wiztrustLogo from "@/assets/companies/wiztrust.png";
 import awsIcon from "@/assets/tech/expertise/aws.svg";
+import djangoIcon from "@/assets/tech/expertise/django.svg";
 import dockerIcon from "@/assets/tech/expertise/docker.svg";
 import langchainIcon from "@/assets/tech/expertise/langchain.svg";
 import nodeIcon from "@/assets/tech/expertise/node.js.svg";
@@ -28,6 +30,37 @@ import Muted from "@/components/ui/typography/Muted.astro";
 import Small from "@/components/ui/typography/Small.astro";
 
 const experiences = [
+  {
+    logo: engieLogo,
+    company: "Engie",
+    position: "Lead Tech",
+    period: "Jul 2026 — Nov 2026",
+    duration: "4 months",
+    field: "Energy",
+    description:
+      "ENGIE is a leading player in France's energy transition, active across the entire energy value chain — renewable energy production, flexibility solutions, local energy infrastructure, gas transport and distribution networks, and energy supply and services. With 46,000+ employees in France, it is the country's leading onshore wind and solar operator.",
+    features: [
+      "Led the technical team, setting engineering standards and driving code reviews",
+      "Designed and rolled out AI workflows for product builders, developers, and the wider team to accelerate delivery",
+      "Built RAG (Retrieval-Augmented Generation) systems powering internal tools and giving teams grounded access to company knowledge",
+      "Deployed and operated services on AWS with infrastructure as code using Terraform and containerized workloads with Docker",
+    ],
+    skills: [
+      "Team leadership & code review",
+      "AI workflow design for product & engineering teams",
+      "RAG systems & knowledge retrieval",
+      "Internal tooling for enterprise teams",
+      "Cloud infrastructure as code",
+    ],
+    tech: [
+      { icon: reactIcon, name: "React" },
+      { icon: typescriptIcon, name: "TypeScript" },
+      { icon: pythonIcon, name: "Python" },
+      { icon: dockerIcon, name: "Docker" },
+      { icon: awsIcon, name: "AWS" },
+      { icon: terraformIcon, name: "Terraform" },
+    ],
+  },
   {
     logo: ooneexLogo,
     company: "Ooneex",
@@ -127,6 +160,7 @@ const experiences = [
     tech: [
       { icon: reactIcon, name: "React" },
       { icon: pythonIcon, name: "Python" },
+      { icon: djangoIcon, name: "Django" },
       { icon: nodeIcon, name: "Node.js" },
       { icon: dockerIcon, name: "Docker" },
       { icon: awsIcon, name: "AWS" },

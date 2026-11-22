@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import airLiquide from "@/assets/companies/air-liquide.svg";
 import deltaRm from "@/assets/companies/delta-rm.png";
+import engie from "@/assets/companies/engie.svg";
 import mata from "@/assets/companies/mata.svg";
 import metaLogo from "@/assets/companies/meta.svg";
 import ooneex from "@/assets/companies/ooneex.svg";
@@ -104,6 +105,14 @@ const companies = [
     logoClass: "resume-logo-meta",
   },
   {
+    logo: engie,
+    name: "Engie",
+    field: "Energy",
+    description:
+      "Energy group driving France's energy transition, from renewables and gas networks to energy supply and services.",
+    logoClass: "",
+  },
+  {
     logo: airLiquide,
     name: "Air Liquide",
     field: "Industrial Gases",
@@ -163,7 +172,8 @@ const coreSkills = [
   {
     title: "AI & Agent",
     description: "RAG, multi-agent systems, LLM routing & orchestration.",
-    detail: "LangChain, CrewAI, OpenRouter, vector DBs (LanceDB, Pinecone), MCP tool integrations.",
+    detail:
+      "LangChain, LangGraph, CrewAI, Temporal, OpenRouter, vector DBs (LanceDB, Pinecone), MCP tool integrations.",
   },
   {
     title: "Dev & Ops",
@@ -188,7 +198,25 @@ const techStack = [
   { label: "Back-End", items: ["Node.js", "NestJS", "FastAPI", "REST APIs", "Microservices"] },
   { label: "Databases", items: ["PostgreSQL", "MongoDB", "Cassandra", "Redis", "RabbitMQ"] },
   { label: "DevOps & Cloud", items: ["Docker", "Kubernetes", "AWS", "Terraform", "GitHub Actions"] },
-  { label: "AI & Agentic", items: ["LangChain", "CrewAI", "OpenRouter", "LanceDB", "Pinecone", "RAG", "MCP"] },
+  {
+    label: "AI & Agentic",
+    items: [
+      "LangChain",
+      "LangGraph",
+      "CrewAI",
+      "Temporal",
+      "OpenAI",
+      "Anthropic",
+      "OpenRouter",
+      "LanceDB",
+      "Pinecone",
+      "RAG",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+    ],
+  },
   { label: "Testing", items: ["Jest", "Bun test", "PyTest", "Vitest"] },
 ];
 
@@ -206,6 +234,29 @@ const languages = [
 ];
 
 const experiences = [
+  {
+    company: "Engie",
+    position: "Lead Tech",
+    period: "Jul 2026 — Nov 2026",
+    field: "Energy",
+    context: ["Energy transition", "46,000+ employees in France", "Internal AI tooling", "RAG systems"],
+    description:
+      "Leading player in France's energy transition, active across the entire energy value chain — renewable production, flexibility solutions, local energy infrastructure, gas networks, and energy supply and services.",
+    features: [
+      "Led the technical team, setting engineering standards and driving code reviews.",
+      "Designed and rolled out AI workflows for product builders, developers, and the wider team to accelerate delivery.",
+      "Built RAG (Retrieval-Augmented Generation) systems powering internal tools and giving teams grounded access to company knowledge.",
+      "Deployed and operated services on AWS with infrastructure as code using Terraform and containerized workloads with Docker.",
+    ],
+    skills: [
+      "Team leadership & code review",
+      "AI workflow design for product & engineering teams",
+      "RAG systems & knowledge retrieval",
+      "Internal tooling for enterprise teams",
+      "Cloud infrastructure as code",
+    ],
+    tech: ["React", "TypeScript", "Python", "Docker", "AWS", "Terraform"],
+  },
   {
     company: "Ooneex",
     position: "Lead Developer",
@@ -279,7 +330,7 @@ const experiences = [
       "Workflow & approval system design",
       "Collaborative enterprise tooling",
     ],
-    tech: ["React", "Python", "Node.js", "Docker", "AWS"],
+    tech: ["React", "Python", "Django", "Node.js", "Docker", "AWS"],
   },
   {
     company: "Air Liquide",
