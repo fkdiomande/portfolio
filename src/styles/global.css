@@ -1,9 +1,13 @@
-@import "tailwindcss";
+@import "tailwindcss" source("../");
 @import "tw-animate-css";
-@import "@fontsource-variable/roboto";
+@import "./fonts.css";
+@import "./sections/ai.css";
+@import "./sections/back.css";
+@import "./sections/dev-ops.css";
+@import "./sections/experiences.css";
+@import "./sections/footer.css";
+@import "./sections/soft.css";
 
-/*---break---*/
-@source "..";
 @custom-variant dark (&:is(.dark *));
 
 @theme {
@@ -396,7 +400,7 @@
   }
 
   body {
-    font-size: 16px;      /* base */
+    font-size: 16px; /* base */
     @apply font-sans bg-background text-foreground tracking-normal overflow-x-hidden;
   }
   html {

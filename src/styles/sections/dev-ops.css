@@ -1,0 +1,5 @@
+@keyframes fill-bar {
+  to {
+    transform: scaleX(1);
+  }
+}

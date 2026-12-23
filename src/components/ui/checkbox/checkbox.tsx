@@ -1,5 +1,6 @@
 import { Checkbox as CheckboxPrimitive } from "@base-ui/react/checkbox";
 import { Check as CheckIcon } from "lucide-react";
+
 import { cn } from "@/lib/utils";
 
 type CheckboxPropsType = CheckboxPrimitive.Root.Props;
