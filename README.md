@@ -11,7 +11,6 @@ bun install
 bun run dev        # http://localhost:4321 — hot reload
 bun run build      # dist/ — the static site
 bun run preview    # http://localhost:4322 — serve dist/ like Cloudflare does
-bun run deploy     # build, then wrangler pages deploy dist
 bun run test && bun run lint && bun run fmt
 ```
 

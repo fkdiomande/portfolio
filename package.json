@@ -8,7 +8,6 @@
     "dev": "bun --hot scripts/dev.ts",
     "build": "bun scripts/build.ts",
     "preview": "bun scripts/preview.ts",
-    "deploy": "bun run build && wrangler pages deploy dist",
     "fmt": "bun fmt --no-script",
     "lint": "bun check",
     "test": "bun test"
